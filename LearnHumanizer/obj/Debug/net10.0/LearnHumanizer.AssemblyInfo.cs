@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LearnHumanizer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07b9ed02e1dcd5e97d630b7d0c8b528c08f65ed5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d04e2e259476530ce07bea3ac6056d5385f72a45")]
 [assembly: System.Reflection.AssemblyProductAttribute("LearnHumanizer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LearnHumanizer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

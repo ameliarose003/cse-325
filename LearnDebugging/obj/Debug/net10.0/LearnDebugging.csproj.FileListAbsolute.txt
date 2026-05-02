@@ -1,0 +1,15 @@
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\bin\Debug\net10.0\LearnDebugging.exe
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\bin\Debug\net10.0\LearnDebugging.deps.json
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\bin\Debug\net10.0\LearnDebugging.runtimeconfig.json
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\bin\Debug\net10.0\LearnDebugging.dll
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\bin\Debug\net10.0\LearnDebugging.pdb
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.AssemblyInfoInputs.cache
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.AssemblyInfo.cs
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.csproj.CoreCompileInputs.cache
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.sourcelink.json
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.dll
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\refint\LearnDebugging.dll
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.pdb
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\LearnDebugging.genruntimeconfig.cache
+C:\Users\amiha\Documents\2026\Spring26\git-projects-sp26\cse-325\LearnDebugging\obj\Debug\net10.0\ref\LearnDebugging.dll
