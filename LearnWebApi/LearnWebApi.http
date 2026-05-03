@@ -1,0 +1,36 @@
+@LearnWebApi_HostAddress = http://localhost:5239
+
+GET {{LearnWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{LearnWebApi_HostAddress}}/pizza/
+Accept: application/json
+
+###
+
+POST {{LearnWebApi_HostAddress}}/pizza/
+Content-Type: application/json
+
+{
+    "name": "Hawaii",
+    "isGlutenFree": false
+}
+
+###
+
+PUT {{LearnWebApi_HostAddress}}/pizza/3
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Hawaiian",
+    "isGlutenFree": false
+}
+
+###
+
+DELETE {{LearnWebApi_HostAddress}}/pizza/4
+
+###
