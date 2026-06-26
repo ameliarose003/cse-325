@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/mslearn-dotnet-files/">
+    <Project Path="mslearn-dotnet-files/LearnFiles/LearnFiles.csproj" />
+  </Folder>
   <Project Path="LearnDebugging/LearnDebugging.csproj" />
+  <Project Path="LearnFiles/LearnFiles.csproj" />
   <Project Path="LearnHumanizer/LearnHumanizer.csproj" />
+  <Project Path="LearnWebAPI/LearnWebAPI.csproj" />
+  <Project Path="NewApiPractice/NewApiPractice.csproj" />
 </Solution>
